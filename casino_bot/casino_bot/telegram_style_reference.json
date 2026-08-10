@@ -1,0 +1,1201 @@
+{
+  "source": "Telegram Bot API",
+  "emoji_pack": {
+    "name": "rollerscasino_by_rollersgamebot",
+    "title": "Rollers Casino",
+    "sticker_type": "custom_emoji",
+    "is_animated": null,
+    "is_video": null,
+    "count": 196,
+    "stickers": [
+      {
+        "file_unique_id": "AgADyCAAAkh1gFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305168430416797896",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADYyEAAqxggVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305427245146055011",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADQyQAAlMEgVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305325707824211011",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADMCQAAgRkgFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305149446661350448",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD0R0AAuDveVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6303332898833440209",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADjh8AAkIfgFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305073846647005070",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD2h0AAkqWgFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305204722890448346",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADDSIAAqSggVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305497579530494477",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADbTIAAsJxgFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305164556356301421",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADiSgAAhVleFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6302898819373738121",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD7B0AAubbgFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305281259207663084",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADGicAAlGZgFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305208051490105114",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADficAAq6leVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6303251320224622462",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADVyUAAhokeVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6303108847569478999",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADbCQAAhUEgFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305043966559528044",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADxyAAAmGigFc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305218015814230215",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADlyAAAtH3gVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305593430315638935",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADHSMAAndcgVc",
+        "emoji": "😀",
+        "custom_emoji_id": "6305422619466277661",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADCh4AAn7GgFc",
+        "emoji": "🎙️",
+        "custom_emoji_id": "6305257722786881034",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADnhsAAiCEgFc",
+        "emoji": "📰",
+        "custom_emoji_id": "6305184751292521374",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADWiQAAlLOeFc",
+        "emoji": "🔥",
+        "custom_emoji_id": "6303014530087658586",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADzR8AAhE_gFc",
+        "emoji": "❗️",
+        "custom_emoji_id": "6305108820565696461",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADZiAAAtJdgFc",
+        "emoji": "🪙",
+        "custom_emoji_id": "6305142634843218022",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADPiIAAgLPeFc",
+        "emoji": "📎",
+        "custom_emoji_id": "6303015286001902142",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADOicAAnaHgVc",
+        "emoji": "💰",
+        "custom_emoji_id": "6305469894171305786",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADBB4AAh5cgVc",
+        "emoji": "🪙",
+        "custom_emoji_id": "6305422237214187012",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD7h8AAjMPgFc",
+        "emoji": "🪙",
+        "custom_emoji_id": "6305056190036451310",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADByAAAgMCgVc",
+        "emoji": "✈️",
+        "custom_emoji_id": "6305323165203570695",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADUyIAApAwgVc",
+        "emoji": "🪙",
+        "custom_emoji_id": "6305374348328837715",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADKSAAAoKqgVc",
+        "emoji": "🃏",
+        "custom_emoji_id": "6305508428617883689",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADRiAAAhghgVc",
+        "emoji": "🎲",
+        "custom_emoji_id": "6305357340258345030",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD5xwAAmm-gFc",
+        "emoji": "🎄",
+        "custom_emoji_id": "6305248836499545319",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADqSEAAmemeFc",
+        "emoji": "🥇",
+        "custom_emoji_id": "6302970639816860073",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADxBwAAlM_gFc",
+        "emoji": "🔥",
+        "custom_emoji_id": "6305109104033537220",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD1x0AAr59eFc",
+        "emoji": "🪙",
+        "custom_emoji_id": "6302925933502275031",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADph8AAo1AgFc",
+        "emoji": "❤️",
+        "custom_emoji_id": "6305110452653268902",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADbSYAAsf_eVc",
+        "emoji": "🪙",
+        "custom_emoji_id": "6303350383645304429",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADeyAAAhsVgFc",
+        "emoji": "🏴‍☠️",
+        "custom_emoji_id": "6305062684027003003",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADjiYAAjACgVc",
+        "emoji": "🎰",
+        "custom_emoji_id": "6305323358477100686",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADQzEAAl0igVc",
+        "emoji": "📱",
+        "custom_emoji_id": "6305358736122720579",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADHSEAAixReVc",
+        "emoji": "📈",
+        "custom_emoji_id": "6303158402902139165",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADByUAAmAdgVc",
+        "emoji": "🚀",
+        "custom_emoji_id": "6305353251449480455",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADmhwAAv3DgFc",
+        "emoji": "✅",
+        "custom_emoji_id": "6305254969712843930",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADEB8AAnRugVc",
+        "emoji": "🔗",
+        "custom_emoji_id": "6305442397790674704",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADcR8AAmArgFc",
+        "emoji": "💵",
+        "custom_emoji_id": "6305087169635557233",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADox0AAuzZgFc",
+        "emoji": "📣",
+        "custom_emoji_id": "6305279085954211235",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADMx4AArjrgFc",
+        "emoji": "❤️",
+        "custom_emoji_id": "6305298653825211955",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8iQAAn2qgFc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305226932166337778",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADoiEAAppagVc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305420570766877090",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD-B8AAgLGgVc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305538665187647480",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8iEAArR6gVc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305455866808115698",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADASQAAp3XgVc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305558022605251585",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADWh0AAhspgVc",
+        "emoji": "🏦",
+        "custom_emoji_id": "6305366149236268378",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADrSEAAt6HgVc",
+        "emoji": "1️⃣",
+        "custom_emoji_id": "6305470340847903149",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADziEAAv61gVc",
+        "emoji": "😭",
+        "custom_emoji_id": "6305521055821734350",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADXSQAAlYIgVc",
+        "emoji": "🎰",
+        "custom_emoji_id": "6305330118755624029",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD0CAAAqk8gFc",
+        "emoji": "👍",
+        "custom_emoji_id": "6305106174865842384",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADwyIAAmxlgVc",
+        "emoji": "🦴",
+        "custom_emoji_id": "6305432467826287299",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADlyIAAqa9gFc",
+        "emoji": "👅",
+        "custom_emoji_id": "6305247998980924055",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADNSAAAmXJgVc",
+        "emoji": "🐕",
+        "custom_emoji_id": "6305542388924293173",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD9yMAAvkegFc",
+        "emoji": "🎫",
+        "custom_emoji_id": "6305073533114393591",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADrR8AAiAbgFc",
+        "emoji": "📰",
+        "custom_emoji_id": "6305069302571605933",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADXSIAArCggFc",
+        "emoji": "🌙",
+        "custom_emoji_id": "6305216156093391453",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8yUAAtptgFc",
+        "emoji": "💎",
+        "custom_emoji_id": "6305160261389002227",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADwB8AAuC2gFc",
+        "emoji": "🐸",
+        "custom_emoji_id": "6305240551507632064",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD2h4AAtwMgVc",
+        "emoji": "🔜",
+        "custom_emoji_id": "6305335092327751386",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD-iMAAlupeVc",
+        "emoji": "🛍️",
+        "custom_emoji_id": "6303255361788847098",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADXyIAAkxWgFc",
+        "emoji": "🤝",
+        "custom_emoji_id": "6305134362736206431",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD5R8AAuDfgFc",
+        "emoji": "⛺️",
+        "custom_emoji_id": "6305285631484370917",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD-R4AAhGhgFc",
+        "emoji": "🎁",
+        "custom_emoji_id": "6305216572705218297",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD6x4AAlzkeVc",
+        "emoji": "🗣",
+        "custom_emoji_id": "6303320237269851883",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8CEAAn67gFc",
+        "emoji": "🗣",
+        "custom_emoji_id": "6305245628158976496",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADBhwAAn1DgFc",
+        "emoji": "🤡",
+        "custom_emoji_id": "6305113682468674566",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADdSAAAkaGgVc",
+        "emoji": "👋",
+        "custom_emoji_id": "6305468588501246069",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADvR8AAtppgVc",
+        "emoji": "🖼",
+        "custom_emoji_id": "6305437338319200189",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADayEAApgQeFc",
+        "emoji": "✈️",
+        "custom_emoji_id": "6302805923526091115",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADQCEAAvxDgFc",
+        "emoji": "🎁",
+        "custom_emoji_id": "6305114227929522496",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADRyIAApHNgVc",
+        "emoji": "🎁",
+        "custom_emoji_id": "6305546975949365831",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAEIgACAbR5Vw",
+        "emoji": "🎁",
+        "custom_emoji_id": "6303267069869695488",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADoSEAAk-PgFc",
+        "emoji": "🎁",
+        "custom_emoji_id": "6305197047783891361",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD0h0AAtLagFc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305280073796689362",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADmyUAAjDCeVc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6303282664895948187",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADnSMAAnAWgVc",
+        "emoji": "⚡",
+        "custom_emoji_id": "6305345623587562397",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADlSIAAkR6eVc",
+        "emoji": "📈",
+        "custom_emoji_id": "6303203585958093461",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADAyAAAu5fgVc",
+        "emoji": "📉",
+        "custom_emoji_id": "6305426429102268419",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD2iQAAkU_gVc",
+        "emoji": "👤",
+        "custom_emoji_id": "6305390518880707802",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADIx8AAuqrgFc",
+        "emoji": "🏪",
+        "custom_emoji_id": "6305228499829399331",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8B8AApuZgVc",
+        "emoji": "👛",
+        "custom_emoji_id": "6305489844294393840",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADgh8AArYZgVc",
+        "emoji": "🔄",
+        "custom_emoji_id": "6305349222770155394",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD1SIAAhbwgVc",
+        "emoji": "📢",
+        "custom_emoji_id": "6305584930575360725",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADayAAAmnggFc",
+        "emoji": "⚠️",
+        "custom_emoji_id": "6305286219894890603",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD5CEAApCIeFc",
+        "emoji": "ℹ️",
+        "custom_emoji_id": "6302937830561685988",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADcCIAAhnOgFc",
+        "emoji": "🏪",
+        "custom_emoji_id": "6305266085088207472",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD0SEAApVwgVc",
+        "emoji": "✅",
+        "custom_emoji_id": "6305444738547851729",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADGCIAAp1cgFc",
+        "emoji": "🤖",
+        "custom_emoji_id": "6305141307698323992",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADZB0AArJHgVc",
+        "emoji": "👥",
+        "custom_emoji_id": "6305399783125163364",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADDR8AAhqrgVc",
+        "emoji": "💬",
+        "custom_emoji_id": "6305509081452912397",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADiSgAAtaSgFc",
+        "emoji": "🔒",
+        "custom_emoji_id": "6305200926139361417",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADRh8AAouUgVc",
+        "emoji": "👑",
+        "custom_emoji_id": "6305484278016778054",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADbSEAAgqUgFc",
+        "emoji": "🐳",
+        "custom_emoji_id": "6305202248989286765",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD-R4AAslrgFc",
+        "emoji": "📥",
+        "custom_emoji_id": "6305157989351300857",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADvSMAAuMygFc",
+        "emoji": "📤",
+        "custom_emoji_id": "6305095428857668541",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADySMAAiT2gFc",
+        "emoji": "⬆️",
+        "custom_emoji_id": "6305310112797959113",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADzR4AApKdgVc",
+        "emoji": "⬇️",
+        "custom_emoji_id": "6305494203686198989",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADIh4AAq7AgFc",
+        "emoji": "👍",
+        "custom_emoji_id": "6305251331875544610",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADviAAAjNBgFc",
+        "emoji": "👎",
+        "custom_emoji_id": "6305111165617840318",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADOSAAAoM9gFc",
+        "emoji": "🔥",
+        "custom_emoji_id": "6305107111168712761",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD4B8AAqQLgFc",
+        "emoji": "❤️",
+        "custom_emoji_id": "6305052277321244640",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADiSUAAvtreVc",
+        "emoji": "⚙️",
+        "custom_emoji_id": "6303187879262692745",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADFB4AArwxgFc",
+        "emoji": "💎",
+        "custom_emoji_id": "6305094161842314772",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADNh4AAiMegVc",
+        "emoji": "🛜",
+        "custom_emoji_id": "6305354088968101430",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADkCEAAnL6gVc",
+        "emoji": "🔗",
+        "custom_emoji_id": "6305596320828629392",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD_iEAAsMKgVc",
+        "emoji": "📎",
+        "custom_emoji_id": "6305332785930314238",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD7yEAAtF3gVc",
+        "emoji": "🗑️",
+        "custom_emoji_id": "6305452692827283951",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADJSIAAtUggFc",
+        "emoji": "📌",
+        "custom_emoji_id": "6305075577518826021",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADKR8AAoDggFc",
+        "emoji": "💬",
+        "custom_emoji_id": "6305286318679138089",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADox4AArCzgVc",
+        "emoji": "💲",
+        "custom_emoji_id": "6305518521791028899",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADlyQAAkhUeFc",
+        "emoji": "📖",
+        "custom_emoji_id": "6302880346719397015",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADNScAAoxyeVc",
+        "emoji": "🤖",
+        "custom_emoji_id": "6303195099102717749",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD7h4AAlgRgFc",
+        "emoji": "💤",
+        "custom_emoji_id": "6305058547973496558",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADFiEAAqAVeVc",
+        "emoji": "🖼️",
+        "custom_emoji_id": "6303092930420678934",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADTyAAAnLTgFc",
+        "emoji": "💬",
+        "custom_emoji_id": "6305271964898435151",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD7CAAAh3tgFc",
+        "emoji": "🔎",
+        "custom_emoji_id": "6305300187128537324",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8h0AAu_lgVc",
+        "emoji": "👥",
+        "custom_emoji_id": "6305573767955357170",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADCyMAAqRcgVc",
+        "emoji": "💡",
+        "custom_emoji_id": "6305422812739805963",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADBScAAiFKgVc",
+        "emoji": "🎉",
+        "custom_emoji_id": "6305402458889791237",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADPiQAAtZKgVc",
+        "emoji": "🌐",
+        "custom_emoji_id": "6305403236278871102",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADLh4AAkRVgFc",
+        "emoji": "©️",
+        "custom_emoji_id": "6305133228864839214",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADXB8AAnN1gFc",
+        "emoji": "❌",
+        "custom_emoji_id": "6305168615100391260",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADPSIAAl4LgVc",
+        "emoji": "✅",
+        "custom_emoji_id": "6305333451650245181",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADuR0AAszMgVc",
+        "emoji": "🔞",
+        "custom_emoji_id": "6305546129840807353",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADNSQAAhdqgFc",
+        "emoji": "🕓",
+        "custom_emoji_id": "6305156125335495733",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADgyQAAoTseVc",
+        "emoji": "🥸",
+        "custom_emoji_id": "6303329205161567363",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADYh0AAnJugVc",
+        "emoji": "1️⃣",
+        "custom_emoji_id": "6305442389200739682",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADLCAAAj-GgFc",
+        "emoji": "2️⃣",
+        "custom_emoji_id": "6305187083459764268",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADciAAAiLlgFc",
+        "emoji": "3️⃣",
+        "custom_emoji_id": "6305291412510351474",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADwBwAAoPrgVc",
+        "emoji": "4️⃣",
+        "custom_emoji_id": "6305579901168655552",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADXSAAAoqFgVc",
+        "emoji": "5️⃣",
+        "custom_emoji_id": "6305467781047394397",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADZCAAAtd1gVc",
+        "emoji": "6️⃣",
+        "custom_emoji_id": "6305450519573831780",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADqyQAAqw5gVc",
+        "emoji": "7️⃣",
+        "custom_emoji_id": "6305384364192572587",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADqTMAAsZ4gVc",
+        "emoji": "8️⃣",
+        "custom_emoji_id": "6305453745094276009",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADRx8AAl5cgVc",
+        "emoji": "9️⃣",
+        "custom_emoji_id": "6305422512092094279",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADViAAApvHgVc",
+        "emoji": "0️⃣",
+        "custom_emoji_id": "6305540421829271638",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADAycAAqsvgVc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305373364781328131",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADrSIAAolVgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305133525217583789",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADWiIAAjmngVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305504816550388314",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADSSAAAryBgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305182122772537417",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADmx4AAr-kgVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305502093541121691",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADdB0AAvdVgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305133997663985012",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADyCEAAijkgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305290338768527816",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADSB8AAuq5gFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305243892992188232",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADPh8AAnPRgVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305551245146857278",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADkB0AAjTTgVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305553173587172752",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADjScAAhSngVc",
+        "emoji": "⭐️",
+        "custom_emoji_id": "6305504657636599693",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8x8AAjZCgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305112278014369779",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADpR0AAuJAgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305110817725488549",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD-yAAAiHEgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305255124331667707",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADRSAAAkN0gFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305167309430333509",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADNSMAAmOWgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305204830264632117",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADLiUAAm7reVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6303328011160659246",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADVosAApFQgVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305409536995920726",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADFB4AAnGGgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305187298208128532",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADGR4AAgJegFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305142841001647641",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADTR8AAjvDeFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6303002336675503949",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADLyEAAswHgVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305329526050136367",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADDSMAAnFcgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305141118719763213",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADeB8AAnekgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305220309326765944",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADtSUAAuD8eVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6303347192484603317",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADUBsAAtFdgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305142630548249424",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADNCQAAgMmgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305081272645461044",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADKSAAAoSngFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305223663696224297",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADwx0AAlfbgVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305562120004050371",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD9CEAAi_hgFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305287070298415604",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADNiQAAkCvgVc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305513642708182070",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD-CAAApY1gFc",
+        "emoji": "☺️",
+        "custom_emoji_id": "6305098396680069368",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADSCUAAlPigFc",
+        "emoji": "😊",
+        "custom_emoji_id": "6305288324428866888",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD2SAAAgQzgFc",
+        "emoji": "😊",
+        "custom_emoji_id": "6305095570591588569",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD1SIAAv_agFc",
+        "emoji": "🚰",
+        "custom_emoji_id": "6305280267070218965",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD1CAAArjMgVc",
+        "emoji": "🐶",
+        "custom_emoji_id": "6305546043941462228",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADJyIAAmw4gVc",
+        "emoji": "🐶",
+        "custom_emoji_id": "6305382989803037223",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADKx4AAsvMgVc",
+        "emoji": "🐶",
+        "custom_emoji_id": "6305546125545840171",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD-CgAAjQfgVc",
+        "emoji": "🙀",
+        "custom_emoji_id": "6305355261494175992",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD2B0AAo7agFc",
+        "emoji": "🐹",
+        "custom_emoji_id": "6305279781738913240",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADbh8AAszFgFc",
+        "emoji": "🎡",
+        "custom_emoji_id": "6305256958282702702",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADQiQAAmFhgFc",
+        "emoji": "🎰",
+        "custom_emoji_id": "6305146547558425666",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADPh8AAs4EgVc",
+        "emoji": "🎰",
+        "custom_emoji_id": "6305326236105187134",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD8SQAApThgVc",
+        "emoji": "🎰",
+        "custom_emoji_id": "6305568979066823921",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADFiAAAvNMgVc",
+        "emoji": "🎰",
+        "custom_emoji_id": "6305405559856177174",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADUCAAAhV4gVc",
+        "emoji": "🐶",
+        "custom_emoji_id": "6305452984885059664",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADAyEAAgpEgVc",
+        "emoji": "⭐",
+        "custom_emoji_id": "6305395763035775235",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADcicAAn0keVc",
+        "emoji": "🧡",
+        "custom_emoji_id": "6303109272771241842",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADbiAAAm2KgVc",
+        "emoji": "💙",
+        "custom_emoji_id": "6305473154051481710",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADVh8AAqzggFc",
+        "emoji": "🉑",
+        "custom_emoji_id": "6305286507657699158",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgAD6BsAAo3KgVc",
+        "emoji": "🥶",
+        "custom_emoji_id": "6305543660234611688",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADoiIAAmaagFc",
+        "emoji": "😊",
+        "custom_emoji_id": "6305209241196044962",
+        "type": "custom_emoji"
+      },
+      {
+        "file_unique_id": "AgADrR4AAturgVc",
+        "emoji": "😊",
+        "custom_emoji_id": "6305509910381600429",
+        "type": "custom_emoji"
+      }
+    ]
+  },
+  "chat": {
+    "id": -1002604374063,
+    "title": "Raika Game",
+    "username": "raikachat",
+    "type": "supergroup",
+    "description": "The first bot with licensed games directly in Telegram!\n\n🏆 Wins: @RaikaWins\n\n👩‍💻Support: @RaikaSupport\n\n💎Updates - @RaikaGame"
+  },
+  "bot": {
+    "id": 8639404236,
+    "username": "rollersgamebot",
+    "can_read_all_group_messages": false
+  }
+}

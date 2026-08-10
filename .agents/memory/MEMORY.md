@@ -1,0 +1,1 @@
+- [Casino import boundary](casino-import-boundary.md) — keep the imported Telegram/payment bot separate from the browser demo until live credentials and production persistence are explicitly configured.

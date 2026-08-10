@@ -1,0 +1,15 @@
+# Runtime state and private data
+bot.env
+*.db
+casino_data.json
+balances_backup.json
+active_rains.json
+transaction_log.json
+user_data_export*.json
+backups/
+
+# Generated Python files
+__pycache__/
+*.py[cod]
+.venv/
+.pythonlibs/

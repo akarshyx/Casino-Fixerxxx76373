@@ -1,45 +1,51 @@
-# [Project name]
+# Rollers Casino
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Rollers Casino is a mobile-friendly Crash game preview built from the imported Telegram casino project, with a local demo wallet and playable round flow.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
-- `pnpm run typecheck` — full typecheck across all packages
-- `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- `pnpm --filter @workspace/rollers-casino run dev` — run the browser casino preview
+- `pnpm --filter @workspace/rollers-casino run typecheck` — check the casino frontend
+- `pnpm --filter @workspace/rollers-casino run build` — build the casino frontend
+- `python -m compileall -q casino_bot` — check the imported Python casino modules
+- The browser preview uses play money only. Telegram, NowPayments, and live wallet services remain disabled until their environment configuration is supplied.
 
 ## Stack
 
-- pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- pnpm workspace, Node.js 24, TypeScript 5.9
+- Browser app: React + Vite
+- Imported bot: Python 3.13, python-telegram-bot, Flask, SQLite/JSON persistence
+- Browser styling: custom CSS with responsive layouts and animated Crash states
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/rollers-casino/src/App.tsx` — playable browser Crash experience and local demo wallet
+- `artifacts/rollers-casino/src/index.css` — casino visual system and responsive layout
+- `casino_bot/main.py` — imported Telegram bot and game handlers from the GitHub repository
+- `casino_bot/crash_server.py` — imported Flask Crash server and balance integration
+- `casino_bot/db.py` — imported prediction-market persistence helpers
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- The browser preview is intentionally local and demo-only so it can be used without Telegram or payment credentials.
+- The original Python bot is preserved as a separate import rather than rewritten into the browser app.
+- The Crash preview mirrors the imported game's core loop: betting window, multiplier climb, cashout, crash result, and recent history.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- Playable Crash round loop with countdown, live multiplier, crash states, betting, cashout, and auto-cashout.
+- Demo wallet with add-funds and reset actions.
+- Recent crash history, live-room player list, game history, fairness modal, and responsible-play messaging.
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+_No additional preferences recorded._
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- Do not enable real-money payments or Telegram polling without explicitly configured credentials and a production-safe persistence setup.
+- The imported Python bot expects additional external modules/configuration in its original environment; compile checks pass, but the browser preview does not launch the bot.
 
 ## Pointers
 
-- See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
+- The web artifact workflow is `artifacts/rollers-casino: web`.
